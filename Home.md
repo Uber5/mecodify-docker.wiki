@@ -1,4 +1,4 @@
-# How to Install Mecodify Locally
+# How to Install Mecodify via Docker
 
 This docker image was built for deployment on a server / in the cloud. It can however be used for a local test setup as well. Here are the detailed steps.
 
@@ -17,6 +17,10 @@ After having taken all steps below, we will be running two docker containers:
 * `mecodify` runs the actual Mecodify service, listening on port 8090, so that we can access Mecodify via `http://localhost:8090`. The port (8090) can be adjusted to suit your environment.
 
 It is advisable to change the passwords used in the steps below to more sophisticated ones.
+
+## Screencast
+
+[![asciicast](https://asciinema.org/a/c91q36qcjozk1kgxos0sunbs2.png)](https://asciinema.org/a/c91q36qcjozk1kgxos0sunbs2)
 
 ## Steps
 
