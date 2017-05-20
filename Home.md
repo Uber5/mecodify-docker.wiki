@@ -7,7 +7,7 @@ This docker image was built for deployment on a server / in the cloud. It can ho
 * Reasonably powerful laptop or desktop computer, probably 4GB RAM minimum, and enough disk space (probably 500MB or more).
 * Linux or OSX operating system.
 * [docker](https://hub.docker.com/), version 1.10 or higher.
-* Sufficient understanding / experience with the above is required to follow these instructions and operate Mecodify propertly. (If this is an issue, ask for help...)
+* Sufficient understanding / experience with the above is required to follow these instructions and operate Mecodify properly. (If this is an issue, ask for help...)
 
 ## Overview
 
