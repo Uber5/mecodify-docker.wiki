@@ -63,7 +63,7 @@ docker run -d \
   mysql:5
 ```
 
-Notes: Replace `/Users/chris/` with the absolute path where you created the `mecodify-files` folder.
+Note: Replace `/Users/chris/` with the absolute path where you created the `mecodify-files` folder.
 
 Once running, create the database and grant access to a `mecodify` user:
 
@@ -85,6 +85,8 @@ docker run -d -p 8090:80 \
   --name mecodify \
   chris5/mecodify-docker:latest
 ```
+
+Again, replace `/Users/chris/` with the absolute path where you created the `mecodify-files` folder
 
 ### Create Local Account
 
