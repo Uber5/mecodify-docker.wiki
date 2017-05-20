@@ -1,10 +1,10 @@
 # How to Install Mecodify Locally
 
-This docker image was built for deployment on a server / in the cloud. It can however be used for a local installation as well. Here are the detailed steps.
+This docker image was built for deployment on a server / in the cloud. It can however be used for a local test setup as well. Here are the detailed steps.
 
 ## Prerequisites
 
-* Reasonably powerful laptop or desktop computer, probably 4GB RAM minimum, and enough disk space (probably 500MB or more).
+* Reasonably powerful laptop or desktop computer, probably 8GB RAM minimum, and enough disk space (probably 2GB or more).
 * Linux or OSX operating system.
 * [docker](https://hub.docker.com/), version 1.10 or higher.
 * Sufficient understanding / experience with the above is required to follow these instructions and operate Mecodify properly. (If this is an issue, ask for help...)
