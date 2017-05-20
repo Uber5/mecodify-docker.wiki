@@ -76,3 +76,18 @@ docker exec -it mecodify-mysql \
 
 Note: When prompted, enter the Mysql root password (`secret` in these instructions).
 
+Next, start the Mecodify container:
+
+```
+docker run -d -p 8090:80 \
+  -v /Users/chris/mecodify-files/configurations.php:/var/www/html/configurations.php \
+  --link mecodify-mysql:mysql \
+  --name mecodify \
+  chris5/mecodify-docker:latest
+```
+
+### Create Local Account
+
+Access `http://localhost:8090`, you should see the Mecodify app.
+
+Now follow [the Mecodify user manual](https://github.com/wsaqaf/mecodify/blob/master/manual.md).
