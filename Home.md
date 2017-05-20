@@ -20,6 +20,8 @@ It is advisable to change the passwords used in the steps below to more sophisti
 
 ## Steps
 
+### Setup Directories and the Configuration File
+
 Create a directory to keep configuration and database files:
 
 ```
@@ -48,4 +50,29 @@ $mysql_db="mecodify";
 $mysql_server = "mysql";
 $mysql_pw = "secret";
 ```
+
+### Create Containers
+
+First, start the database container:
+
+```
+docker run -d \
+  -e MYSQL_ROOT_PASSWORD=secret \
+  -v /Users/chris/mecodify-files/data:/var/lib/mysql \
+  --name mecodify-mysql \
+  mysql:5
+```
+
+Notes: Replace `/Users/chris/` with the absolute path where you created the `mecodify-files` folder.
+
+Once running, create the database and grant access to a `mecodify` user:
+
+```
+docker exec -it mecodify-mysql \
+  mysql -u root -p -e "create database mecodify;"
+docker exec -it mecodify-mysql \
+  mysql -u root -p -e "grant all on '*.*' to 'mecodify'@'%' identified by 'secret';"
+```
+
+Note: When prompted, enter the Mysql root password (`secret` in these instructions).
 
