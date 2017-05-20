@@ -71,7 +71,7 @@ Once running, create the database and grant access to a `mecodify` user:
 docker exec -it mecodify-mysql \
   mysql -u root -p -e "create database mecodify;"
 docker exec -it mecodify-mysql \
-  mysql -u root -p -e "grant all on '*.*' to 'mecodify'@'%' identified by 'secret';"
+  mysql -u root -p -e "grant all on *.* to 'mecodify'@'%' identified by 'secret';"
 ```
 
 Note: When prompted, enter the Mysql root password (`secret` in these instructions).
