@@ -88,7 +88,7 @@ docker run -d -p 8090:80 \
 
 Again, replace `/Users/chris/` with the absolute path where you created the `mecodify-files` folder
 
-### Create Local Account
+### Use Mecodify
 
 Access `http://localhost:8090`, you should see the Mecodify app.
 
