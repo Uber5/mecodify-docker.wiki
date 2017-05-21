@@ -16,7 +16,12 @@ After having taken all steps below, we will be running two docker containers:
 * `mecodify-mysql` runs a mysql database for us.
 * `mecodify` runs the actual Mecodify service, listening on port 8090, so that we can access Mecodify via `http://localhost:8090`. The port (8090) can be adjusted to suit your environment.
 
-It is advisable to change the passwords used in the steps below to more sophisticated ones.
+Tips:
+
+* If you want to use a pre existing MySQL, then installation becomes easier: You don't need
+  the "data" directory, and can skip the first "docker run" command. Just use your own database details
+  in `configurations.php`.
+* It is advisable to change the passwords used in the steps below to more sophisticated ones.
 
 ## Screencast
 
